@@ -1,0 +1,1522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Best IPTV Subscription Provider</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@500;600;700&family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary-blue: #4669f2;
+      --primary-blue-hover: #3556d8;
+      --dark-text: #2c3e50;
+      --body-text: #556270;
+      --light-bg: #ffffff;
+      --card-gray: #bcbcbc;
+      --card-inner: #f4f4f4;
+      --card-badge: #f2f2f2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      color: var(--body-text);
+      background-color: var(--light-bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ================= HERO SECTION ================= */
+    .hero {
+      position: relative;
+      min-height: 680px;
+      width: 100%;
+      background:
+        linear-gradient(rgba(12, 16, 24, 0.58), rgba(12, 16, 24, 0.65)),
+        url('https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1920&q=80') center center / cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #ffffff;
+      padding: 80px 20px;
+    }
+
+    .hero-content {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-family: 'Dosis', sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 16px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-subtitle {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.7;
+      margin-bottom: 14px;
+      color: #f3f5f8;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero-checklist {
+      list-style: none;
+      margin: 0 auto 22px;
+      display: inline-block;
+      text-align: center;
+    }
+
+    .hero-checklist li {
+      font-size: 13.5px;
+      margin-bottom: 7px;
+      color: #eef1f5;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
+    }
+
+    .hero-checklist li .check {
+      color: #f1c40f;
+      font-weight: 700;
+      margin-right: 5px;
+    }
+
+    .hero-contact {
+      font-size: 13.5px;
+      margin-bottom: 24px;
+      color: #ffffff;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
+    }
+
+    .hero-contact a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .hero-contact a:hover {
+      text-decoration: underline;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .btn-hero-primary {
+      background-color: var(--primary-blue);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 13px 34px;
+      border-radius: 50px;
+      border: none;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.25s ease, transform 0.2s ease;
+    }
+
+    .btn-hero-primary:hover {
+      background-color: var(--primary-blue-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-hero-outline {
+      background: rgba(0, 0, 0, 0.25);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 13px 32px;
+      border-radius: 50px;
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      text-decoration: none;
+      cursor: pointer;
+      min-width: 240px;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .btn-hero-outline:hover {
+      background: #ffffff;
+      color: #1e2736;
+    }
+
+    /* ================= CONTAINER ================= */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ================= PRICING SECTION ================= */
+    .pricing-section {
+      padding: 50px 0 70px;
+      text-align: center;
+    }
+
+    .pricing-heading {
+      font-family: 'Dosis', sans-serif;
+      font-size: 28px;
+      font-weight: 600;
+      color: #2c353d;
+      margin-bottom: 24px;
+    }
+
+    .top-action-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      gap: 20px;
+      max-width: 1050px;
+      margin: 0 auto 30px;
+    }
+
+    .pill-btn {
+      flex: 1 1 280px;
+      max-width: 320px;
+      background-color: var(--primary-blue);
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 14px 24px;
+      border-radius: 50px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+      border: none;
+      transition: background 0.25s ease, transform 0.2s ease;
+    }
+
+    .pill-btn:hover {
+      background-color: var(--primary-blue-hover);
+      transform: translateY(-2px);
+    }
+
+    .pricing-subheading {
+      font-size: 16px;
+      color: #6b84e8;
+      margin-bottom: 42px;
+      font-weight: 400;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      max-width: 1080px;
+      margin: 0 auto;
+      align-items: end;
+    }
+
+    .price-card {
+      background-color: var(--card-gray);
+      border-radius: 6px;
+      padding: 18px 0 24px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .price-card.featured {
+      padding-top: 16px;
+      padding-bottom: 26px;
+    }
+
+    .duration-ribbon {
+      background-color: var(--card-badge);
+      color: #111111;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 10px 20px;
+      border-radius: 6px 0 0 6px;
+      width: 92%;
+      align-self: flex-end;
+      margin-right: -8px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    }
+
+    .price-amount {
+      font-family: 'Roboto', sans-serif;
+      font-size: 44px;
+      font-weight: 700;
+      color: #0b0b0b;
+      margin: 22px 0 18px;
+      line-height: 1.1;
+    }
+
+    .features-box {
+      background-color: var(--card-inner);
+      border-radius: 6px;
+      padding: 20px 16px;
+      width: 92%;
+      align-self: flex-start;
+      margin-left: -6px;
+      text-align: left;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    .bonus-title {
+      font-size: 23px;
+      font-weight: 600;
+      color: #111111;
+      text-align: center;
+      margin-bottom: 18px;
+      padding-top: 4px;
+    }
+
+    .card-features {
+      list-style: none;
+    }
+
+    .card-features li {
+      font-size: 12px;
+      font-weight: 700;
+      color: #1e1e1e;
+      margin-bottom: 11px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.35;
+    }
+
+    .card-features li:last-child {
+      margin-bottom: 0;
+    }
+
+    .play-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 14px;
+      height: 14px;
+      min-width: 14px;
+      background-color: #4a89dc;
+      border-radius: 2px;
+      margin-top: 1px;
+    }
+
+    .play-badge svg {
+      width: 8px;
+      height: 8px;
+      fill: #ffffff;
+    }
+
+    .card-order-wrap {
+      width: 88%;
+      align-self: flex-end;
+      margin-right: -8px;
+      margin-top: 22px;
+      position: relative;
+    }
+
+    .card-order-wrap::before {
+      content: '';
+      position: absolute;
+      top: -6px;
+      right: 14px;
+      border-left: 7px solid #2b54c7;
+      border-top: 6px solid transparent;
+    }
+
+    .btn-card-order {
+      display: block;
+      width: 100%;
+      background-color: #3f66f5;
+      color: #0b0b0b;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 11px 16px;
+      border-radius: 25px 0 0 25px;
+      text-decoration: none;
+      text-align: center;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-card-order:hover {
+      background-color: #2f55e0;
+      color: #ffffff;
+    }
+
+    /* ================= VALUE PROP & COVERAGE ================= */
+    .info-section {
+      padding: 60px 20px 50px;
+    }
+
+    .info-block-center {
+      max-width: 720px;
+      margin: 0 auto 65px;
+    }
+
+    .info-block-center h2 {
+      font-family: 'Dosis', sans-serif;
+      font-size: 40px;
+      font-weight: 600;
+      color: #343d46;
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+
+    .info-block-center p {
+      font-size: 15px;
+      color: #5c6873;
+      margin-bottom: 18px;
+      line-height: 1.75;
+    }
+
+    .coverage-block {
+      max-width: 1140px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .coverage-block h3 {
+      font-family: 'Dosis', sans-serif;
+      font-size: 32px;
+      font-weight: 600;
+      color: #343d46;
+      margin-bottom: 16px;
+    }
+
+    .coverage-block p {
+      font-size: 14.5px;
+      color: #3a444e;
+      line-height: 1.7;
+    }
+
+    /* ================= 6 FEATURE ICONS GRID ================= */
+    .features-grid-section {
+      padding: 50px 20px 80px;
+    }
+
+    .features-6-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 48px 36px;
+      max-width: 980px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .feature-item {
+      padding: 10px;
+    }
+
+    .feature-icon-box {
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .feature-item h4 {
+      font-family: 'Dosis', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #434e59;
+      margin-bottom: 12px;
+    }
+
+    .feature-item p {
+      font-size: 13.5px;
+      color: #636e79;
+      line-height: 1.7;
+    }
+
+    /* ================= LIVE SPORT & TV-SHOWS SPLIT ================= */
+    .split-section {
+      padding: 50px 20px 80px;
+    }
+
+    .split-container {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .split-left h2 {
+      font-family: 'Dosis', sans-serif;
+      font-size: 34px;
+      font-weight: 600;
+      color: #343d46;
+      line-height: 1.25;
+      margin-bottom: 18px;
+    }
+
+    .split-intro {
+      font-size: 14px;
+      color: #7c8792;
+      line-height: 1.8;
+      margin-bottom: 34px;
+    }
+
+    .split-intro strong {
+      color: #49545e;
+    }
+
+    .split-feature-list {
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    .split-feature-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 22px;
+    }
+
+    .split-row-icon {
+      width: 28px;
+      min-width: 28px;
+      margin-top: 3px;
+      color: var(--primary-blue);
+    }
+
+    .split-row-text h5 {
+      font-family: 'Dosis', sans-serif;
+      font-size: 17px;
+      font-weight: 600;
+      color: #343d46;
+      margin-bottom: 6px;
+    }
+
+    .split-row-text p {
+      font-size: 13.5px;
+      color: #636e79;
+      line-height: 1.65;
+    }
+
+    .split-right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .media-showcase-card {
+      width: 100%;
+      max-width: 440px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+      position: relative;
+      background: #141a24;
+    }
+
+    .media-showcase-card img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      display: block;
+      opacity: 0.9;
+    }
+
+    .media-showcase-badge {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      background: rgba(15, 22, 36, 0.85);
+      backdrop-filter: blur(6px);
+      color: #ffffff;
+      padding: 12px 16px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+    }
+
+    .live-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      background-color: #ff3b30;
+      border-radius: 50%;
+      margin-right: 6px;
+    }
+
+    /* ================= TESTIMONIALS SECTION ================= */
+    .testimonials-section {
+      padding: 40px 20px 70px;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .testimonial-card {
+      background: #ffffff;
+      padding: 36px 32px;
+      border-radius: 4px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+      border: 1px solid #f2f4f7;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .stars {
+      color: #ffb800;
+      font-size: 16px;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+    }
+
+    .testimonial-quote {
+      font-size: 14px;
+      color: #556270;
+      line-height: 1.75;
+      margin-bottom: 26px;
+    }
+
+    .quote-mark {
+      color: #b0bac5;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .author-avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background-color: #e8eefc;
+      color: var(--primary-blue);
+      font-weight: 700;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .author-info h6 {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #343d46;
+      margin-bottom: 2px;
+    }
+
+    .author-info span {
+      font-size: 12px;
+      color: #9aa5b1;
+    }
+
+    /* ================= BOTTOM 2-COLUMN FEATURES ================= */
+    .bottom-features-section {
+      padding: 40px 20px 90px;
+    }
+
+    .bottom-features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 44px 60px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .bottom-feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .bottom-feature-icon {
+      width: 34px;
+      min-width: 34px;
+      color: #4657b8;
+      margin-top: 2px;
+    }
+
+    .bottom-feature-text h5 {
+      font-family: 'Dosis', sans-serif;
+      font-size: 17px;
+      font-weight: 600;
+      color: #343d46;
+      margin-bottom: 8px;
+    }
+
+    .bottom-feature-text p {
+      font-size: 13.5px;
+      color: #636e79;
+      line-height: 1.7;
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      border-top: 1px solid #eeeeee;
+      padding: 28px 20px;
+      font-size: 12.5px;
+      color: #6c757d;
+    }
+
+    .footer-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .footer-links a,
+    .footer-links button {
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: inherit;
+      color: #556270;
+      text-decoration: none;
+      border-bottom: 1px dotted #9aa5b1;
+      padding-bottom: 1px;
+      cursor: pointer;
+    }
+
+    .footer-links a:hover,
+    .footer-links button:hover {
+      color: var(--primary-blue);
+    }
+
+    .footer-sep {
+      color: #b0bac5;
+    }
+
+    /* ================= MODAL POPUPS ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 20px;
+    }
+
+    .modal-backdrop.active {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #ffffff;
+      border-radius: 10px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 32px 34px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+      position: relative;
+      animation: fadeIn 0.2s ease;
+      text-align: left;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .modal-close {
+      position: sticky;
+      top: 0;
+      float: right;
+      background: #f3f5f8;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 20px;
+      line-height: 1;
+      color: #49545e;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover {
+      background: #e2e6ec;
+      color: #111111;
+    }
+
+    .modal-box h3 {
+      font-family: 'Dosis', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: #2c353d;
+      margin-bottom: 12px;
+      padding-right: 36px;
+    }
+
+    .modal-body-content {
+      font-size: 14px;
+      color: #556270;
+      line-height: 1.75;
+    }
+
+    .modal-body-content h4 {
+      font-family: 'Dosis', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #2c353d;
+      margin: 18px 0 6px;
+    }
+
+    .modal-body-content p {
+      margin-bottom: 12px;
+    }
+
+    .modal-body-content ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    .modal-body-content li {
+      margin-bottom: 6px;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid #eef1f5;
+      padding: 12px 0;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-q {
+      font-weight: 700;
+      color: #2c353d;
+      margin-bottom: 5px;
+      font-size: 14.5px;
+    }
+
+    .faq-a {
+      color: #5c6873;
+      font-size: 13.5px;
+      margin: 0;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 992px) {
+      .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+      }
+      .features-6-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .split-container {
+        grid-template-columns: 1fr;
+      }
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero h1 {
+        font-size: 28px;
+      }
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+      .features-6-grid,
+      .bottom-features-grid {
+        grid-template-columns: 1fr;
+      }
+      .top-action-pills {
+        justify-content: center;
+      }
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+      .modal-box {
+        padding: 24px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>The Best IPTV Subscription Provider</h1>
+      <p class="hero-subtitle">
+        Enjoy The Best IPTV Subscription Service at affordable prices! Get access to over 12000 Live TV Channels + VOD that works on all of your favorite devices.
+      </p>
+      <ul class="hero-checklist">
+        <li><span class="check">✓</span> Thousands of HD Television Channels</li>
+        <li><span class="check">✓</span> Movies and TV Shows Updated weekly</li>
+        <li><span class="check">✓</span> High-Quality Video Streaming</li>
+        <li><span class="check">✓</span> 24/7 Customer Support</li>
+      </ul>
+      <div class="hero-contact">
+        📧 Contact us : <a href="mailto:contact@rockettv.site">contact@rockettv.site</a>
+      </div>
+      <div class="hero-buttons">
+        <a href="#pricing" class="btn-hero-primary">ORDER NOW</a>
+        <a href="mailto:contact@rockettv.site?subject=IPTV%20Offer%20Inquiry" class="btn-hero-outline">GET OFFER FROM EMAIL</a>
+        <a href="https://wa.me/212629917205?text=Hello%2C%20I%20would%20like%20to%20get%20an%20IPTV%20offer" target="_blank" rel="noopener" class="btn-hero-outline">GET OFFER FROM WHATSAPP</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== PRICING SECTION ==================== -->
+  <section id="pricing" class="pricing-section">
+    <div class="container">
+      <h2 class="pricing-heading">Cheap Prices and High Quality IPTV servcie from Subscription IPTV</h2>
+
+      <div class="top-action-pills">
+        <button type="button" class="pill-btn" onclick="openPageModal('channel-list')">
+          FULL CHANNEL LIST
+        </button>
+        <button type="button" class="pill-btn" onclick="openPageModal('help-center')">
+          IPTV HELP CENTER
+        </button>
+        <a href="https://wa.me/212629917205" target="_blank" rel="noopener" class="pill-btn">
+          CHAT WITH US 👋
+        </a>
+      </div>
+
+      <p class="pricing-subheading">Largest Selection of worldwide channels.</p>
+
+      <div class="pricing-grid">
+        <!-- Card 1: 12 Month -->
+        <div class="price-card featured">
+          <div class="duration-ribbon">12 Month</div>
+          <div class="price-amount">$61.99</div>
+          <div class="features-box">
+            <div class="bonus-title">+ 2 Month Free</div>
+            <ul class="card-features">
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>12000 Live channels</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>50000 Movies and TV Show</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Full HD & HD & SD Channels</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>All top sport channels & Pay Per View</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>NBA, NHL, NFL Package</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Movies & TV shows on demand</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>TV Guide (EPG)</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Anti-Freeze Technology</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>24/7 support</li>
+            </ul>
+          </div>
+          <div class="card-order-wrap">
+            <a href="https://www.paypal.com/ncp/payment/LGRY4CSZDHH92" target="_blank" rel="noopener" class="btn-card-order">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Card 2: 1 Month -->
+        <div class="price-card">
+          <div class="duration-ribbon">1 Month</div>
+          <div class="price-amount">$8.99</div>
+          <div class="features-box">
+            <ul class="card-features">
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>12000 Live channels</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>50000 Movies and TV Show</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Full HD & HD & SD Channels</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>All top sport channels & Pay Per View</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>NBA, NHL, NFL Package</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Movies & TV shows on demand</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>TV Guide (EPG)</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Anti-Freeze Technology</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>24/7 support</li>
+            </ul>
+          </div>
+          <div class="card-order-wrap">
+            <a href="https://www.paypal.com/ncp/payment/J8Q7MXWUFDCW4" target="_blank" rel="noopener" class="btn-card-order">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Card 3: 3 Month -->
+        <div class="price-card">
+          <div class="duration-ribbon">3 Month</div>
+          <div class="price-amount">$21.99</div>
+          <div class="features-box">
+            <ul class="card-features">
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>12000 Live channels</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>50000 Movies and TV Show</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Full HD & HD & SD Channels</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>All top sport channels & Pay Per View</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>NBA, NHL, NFL Package</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Movies & TV shows on demand</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>TV Guide (EPG)</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Anti-Freeze Technology</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>24/7 support</li>
+            </ul>
+          </div>
+          <div class="card-order-wrap">
+            <a href="https://www.paypal.com/ncp/payment/25E3FL88E9KQ4" target="_blank" rel="noopener" class="btn-card-order">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Card 4: 6 Month -->
+        <div class="price-card">
+          <div class="duration-ribbon">6 Month</div>
+          <div class="price-amount">$38.99</div>
+          <div class="features-box">
+            <ul class="card-features">
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>12000 Live channels</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>50000 Movies and TV Show</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Full HD & HD & SD Channels</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>All top sport channels & Pay Per View</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>NBA, NHL, NFL Package</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Movies & TV shows on demand</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>TV Guide (EPG)</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>Anti-Freeze Technology</li>
+              <li><span class="play-badge"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></span>24/7 support</li>
+            </ul>
+          </div>
+          <div class="card-order-wrap">
+            <a href="https://www.paypal.com/ncp/payment/7L9K9GL8NS8XN" target="_blank" rel="noopener" class="btn-card-order">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VALUE PROP & COUNTRIES ==================== -->
+  <section class="info-section">
+    <div class="info-block-center">
+      <h2>Thousands of Worldwide Channels. A Fraction of Cable Costs.</h2>
+      <p>
+        Our IPTV Subscription Service is transforming the way you watch TV by giving you unlimited access to all the channels, movies, TV shows that you want at a price that you will love!
+      </p>
+      <p>
+        Are you tired of spending hundreds of dollars per year on cable only to receive limited channels? Would you like to instantly stream HD channels from around the world, while being a click-away from all the latest movies and TV shows on-demand?
+      </p>
+      <p>
+        Our IPTV service makes it faster, easier and cheaper than ever to watch everything you want with a clear, high-quality picture. All you need is our IPTV subscription and a device connected to the internet and you can choose from the world’s largest selection of IPTV channels!
+      </p>
+    </div>
+
+    <div class="coverage-block">
+      <h3>We Cover Almost All Countries Around The World</h3>
+      <p>
+        We offer thousands of IPTV channels covering the Uk, USA, Canada, Portugal, Albania, Germany, Italy, France, Brasil, Romania, Greece, Spain, Ireland, Latino countries, Arabic countries and almost all countries around the world.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== 6 FEATURE GRID ==================== -->
+  <section class="features-grid-section">
+    <div class="features-6-grid">
+      <!-- Item 1 -->
+      <div class="feature-item">
+        <div class="feature-icon-box">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#34d058" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+          </svg>
+        </div>
+        <h4>Thousands of Channels</h4>
+        <p>Your IPTV subscription offers you international IPTV channels from around the world, including all major channels from the US, UK and across Europe.</p>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="feature-item">
+        <div class="feature-icon-box">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1e37d8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+            <polyline points="16 7 22 7 22 13"></polyline>
+            <line x1="2" y1="21" x2="22" y2="21"></line>
+          </svg>
+        </div>
+        <h4>Video On Demand</h4>
+        <p>Stream full seasons of the top TV shows, the latest hit movies, children’s shows and everything else you want from the comprehensive VOD library.</p>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="feature-item">
+        <div class="feature-icon-box">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#e8491d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="23 7 16 12 23 17 23 7"></polygon>
+            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+          </svg>
+        </div>
+        <h4>Watch on Any Device</h4>
+        <p>Our IPTV streaming works on devices such as Smart TVs, Android, Amazon Fire Stick, KODI, MAG and anything else that supports M3U or portals.</p>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="feature-item">
+        <div class="feature-icon-box">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6f2c91" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+            <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
+            <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+            <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+          </svg>
+        </div>
+        <h4>World Class Support</h4>
+        <p>We offer in-depth tutorials and client support to make installation, and streaming amazingly quick and simple, no matter where you are in the world.</p>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="feature-item">
+        <div class="feature-icon-box">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="1" x2="12" y2="23"></line>
+            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+          </svg>
+        </div>
+        <h4>Safe & Secure Payment</h4>
+        <p>Secure Payments – No complicated billing processes required.</p>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="feature-item">
+        <div class="feature-icon-box">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6aa6c8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            <circle cx="9" cy="11.5" r="0.8" fill="#6aa6c8"></circle>
+            <circle cx="12" cy="11.5" r="0.8" fill="#6aa6c8"></circle>
+            <circle cx="15" cy="11.5" r="0.8" fill="#6aa6c8"></circle>
+          </svg>
+        </div>
+        <h4>14-Day Money-Back Guarantee</h4>
+        <p>If you feel our services is not a good fit, we will grant you a full refund.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LIVE SPORT & TV-SHOWS SPLIT ==================== -->
+  <section class="split-section">
+    <div class="split-container">
+      <div class="split-left">
+        <h2>Live Sport and TV-shows with our IPTV</h2>
+        <p class="split-intro">
+          With our complete and large collection of TV channels, never miss your favorite sport games and TV shows. You can be the first one to see your new episode of your favorite TV series.<br />
+          <strong>yeflex</strong> TV Channels and VODs are nice for any type of interest. Sports, News, Cartoon, Movie, Series, Adult and ... all in one account!
+        </p>
+
+        <div class="split-feature-list">
+          <div class="split-feature-row">
+            <div class="split-row-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <div class="split-row-text">
+              <h5>FULL 4K/HD/FHD QUALITY</h5>
+              <p>Most our TV channels are available in HD quality and some of them are in 4K</p>
+            </div>
+          </div>
+
+          <div class="split-feature-row">
+            <div class="split-row-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+            </div>
+            <div class="split-row-text">
+              <h5>Fast Zapping</h5>
+              <p>Our IPTV service has an incredible channel zapping time, roughly 0.5 seconds!</p>
+            </div>
+          </div>
+
+          <div class="split-feature-row">
+            <div class="split-row-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a10 10 0 0 0-10 10h20A10 10 0 0 0 12 2z"></path>
+                <line x1="12" y1="12" x2="16" y2="7"></line>
+              </svg>
+            </div>
+            <div class="split-row-text">
+              <h5>Weekly Updates</h5>
+              <p>You can easily read, edit, and write your own code, or change everything.</p>
+            </div>
+          </div>
+
+          <div class="split-feature-row">
+            <div class="split-row-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div class="split-row-text">
+              <h5>Fast Order Delivery</h5>
+              <p>We Deliver Your Premium IPTV subscription A Few hours After Payment Is Made</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="split-right">
+        <div class="media-showcase-card">
+          <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=80" alt="Live Sport and TV-shows with our IPTV" />
+          <div class="media-showcase-badge">
+            <span><span class="live-dot"></span>LIVE SPORTS & 4K VOD</span>
+            <strong>Ultra HD 60FPS</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS SECTION ==================== -->
+  <section class="testimonials-section">
+    <div class="testimonials-grid">
+      <!-- Review 1 -->
+      <div class="testimonial-card">
+        <div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-quote">
+            <span class="quote-mark">“</span> Extremely helpful customer support and the channels are exactly what I’m looking for, especially as all the main Czech channels are there. <span class="quote-mark">”</span>
+          </p>
+        </div>
+        <div class="testimonial-author">
+          <div class="author-avatar">IA</div>
+          <div class="author-info">
+            <h6>Ilyass Amiri</h6>
+            <span>@ilyass</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="testimonial-card">
+        <div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-quote">
+            <span class="quote-mark">“</span> I was a bit wary of subscribing at first so pumped for the 6 months subscription to see how it was. I was so impressed with the quality. <span class="quote-mark">”</span>
+          </p>
+        </div>
+        <div class="testimonial-author">
+          <div class="author-avatar">HS</div>
+          <div class="author-info">
+            <h6>Hossein Shams</h6>
+            <span>@shamsoft</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="testimonial-card">
+        <div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-quote">
+            <span class="quote-mark">“</span> Large selection of IPTV channels, fast, efficient and it works. special thanks to the customer service they helped me with the whole process <span class="quote-mark">”</span>
+          </p>
+        </div>
+        <div class="testimonial-author">
+          <div class="author-avatar">DF</div>
+          <div class="author-info">
+            <h6>Delaney Faulk</h6>
+            <span>@delaney</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BOTTOM 2-COLUMN FEATURES ==================== -->
+  <section class="bottom-features-section">
+    <div class="bottom-features-grid">
+      <!-- Item 1 -->
+      <div class="bottom-feature-item">
+        <div class="bottom-feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+            <rect x="9" y="16" width="6" height="2" rx="0.5"></rect>
+          </svg>
+        </div>
+        <div class="bottom-feature-text">
+          <h5>Instant Activation!</h5>
+          <p>A few moments after your order the service will be ready and you get full access to all features.</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="bottom-feature-item">
+        <div class="bottom-feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+        </div>
+        <div class="bottom-feature-text">
+          <h5>15,000+ TV Channels</h5>
+          <p>Get full access to over 15,000 TV Channels and never miss any of your favorite TV Shows or Sport Games.</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="bottom-feature-item">
+        <div class="bottom-feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 12 12 17 22 12"></polyline>
+            <polyline points="2 17 12 22 22 17"></polyline>
+          </svg>
+        </div>
+        <div class="bottom-feature-text">
+          <h5>Multiple Device and Format</h5>
+          <p>You can order the service according your device or app. We suggest M3U, MAG and Enigma Formats.</p>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="bottom-feature-item">
+        <div class="bottom-feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <polygon points="10 12 15 15 10 18 10 12"></polygon>
+          </svg>
+        </div>
+        <div class="bottom-feature-text">
+          <h5>10,000 to 24,000 VODs</h5>
+          <p>VibFlix service includes also 10,000 to 24,000 Video on Demands (popular movies, series and ...)</p>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="bottom-feature-item">
+        <div class="bottom-feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="4.93" y1="4.93" x2="9.17" y2="9.17"></line>
+            <line x1="14.83" y1="14.83" x2="19.07" y2="19.07"></line>
+            <line x1="14.83" y1="9.17" x2="19.07" y2="4.93"></line>
+            <line x1="4.93" y1="19.07" x2="9.17" y2="14.83"></line>
+          </svg>
+        </div>
+        <div class="bottom-feature-text">
+          <h5>Fast Support</h5>
+          <p>We have provide different contact method. So you can contact us any time. Join live chat or leave a message. We will contact you as soon as possible.</p>
+        </div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="bottom-feature-item">
+        <div class="bottom-feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 3v7a6 6 0 0 0 12 0V3"></path>
+            <line x1="4" y1="3" x2="8" y2="3"></line>
+            <line x1="16" y1="3" x2="20" y2="3"></line>
+            <line x1="4" y1="7" x2="8" y2="7"></line>
+            <line x1="16" y1="7" x2="20" y2="7"></line>
+          </svg>
+        </div>
+        <div class="bottom-feature-text">
+          <h5>Auto and free update</h5>
+          <p>We usually update and add new TV Channels and VODs to the service. Once you subscribe you will receive any update for free during your service.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>Copyright © 2026 RocketTV . All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#">Accueil</a>
+        <span class="footer-sep">•</span>
+        <button type="button" onclick="openPageModal('faq')">FAQ</button>
+        <span class="footer-sep">•</span>
+        <button type="button" onclick="openPageModal('privacy')">Privacy Policy</button>
+        <span class="footer-sep">•</span>
+        <button type="button" onclick="openPageModal('refund')">Refund Policy</button>
+        <span class="footer-sep">•</span>
+        <button type="button" onclick="openPageModal('terms')">Terms and Conditions</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== POPUP SCREEN MODAL ==================== -->
+  <div id="actionModal" class="modal-backdrop" onclick="closeModalOnOutside(event)">
+    <div class="modal-box">
+      <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
+      <h3 id="modalTitle"></h3>
+      <div id="modalBody" class="modal-body-content"></div>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('actionModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBody = document.getElementById('modalBody');
+
+    const pageScreens = {
+      'channel-list': {
+        title: 'Full Channel List',
+        html: `
+          <p>Access <strong>12,000+ Live TV Channels</strong> and <strong>50,000+ Movies & TV Series (VOD)</strong> in 4K, Full HD, HD, and SD quality:</p>
+          <ul>
+            <li><strong>Sports & PPV:</strong> NBA, NHL, NFL, Premier League, Champions League, La Liga, Serie A, UFC, Boxing, Formula 1, and all major Pay-Per-View events.</li>
+            <li><strong>North America:</strong> USA, Canada, and Latino networks (Entertainment, News, Local Channels, Kids, Documentary).</li>
+            <li><strong>Europe & UK:</strong> UK, France, Germany, Italy, Spain, Portugal, Albania, Romania, Greece, Ireland, Czech Republic, and Scandinavia.</li>
+            <li><strong>Middle East & International:</strong> Arabic channels, BeIN Sports, OSN, MBC, and worldwide international bouquets.</li>
+          </ul>
+        `
+      },
+      'help-center': {
+        title: 'IPTV Help Center',
+        html: `
+          <p>Quick setup instructions for your favorite streaming device:</p>
+          <h4>1. Amazon Fire Stick / Android TV</h4>
+          <p>Install <strong>IPTV Smarters Pro</strong> or <strong>TiviMate</strong>, choose <em>Login with Xtream Codes API</em>, and enter the Server URL, Username, and Password sent to your email.</p>
+          <h4>2. Smart TV (Samsung / LG)</h4>
+          <p>Download <strong>IBO Player</strong>, <strong>SET IPTV</strong>, or <strong>Smart IPTV</strong> from your TV App Store and upload your M3U playlist link.</p>
+          <h4>3. MAG Box / Enigma2</h4>
+          <p>Send us your device MAC address via WhatsApp or email and we will activate your portal immediately.</p>
+        `
+      },
+      'faq': {
+        title: 'Frequently Asked Questions (FAQ)',
+        html: `
+          <div class="faq-item">
+            <div class="faq-q">1. How fast will I receive my IPTV subscription after payment?</div>
+            <p class="faq-a">Activation is fast—your login credentials (M3U link & Xtream Codes) are delivered to your email shortly after your order is confirmed.</p>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">2. Which devices are supported?</div>
+            <p class="faq-a">Our service works on Smart TVs (Samsung, LG, Sony), Amazon Fire Stick, Android TV boxes, smartphones (iOS & Android), Windows/Mac PCs, MAG boxes, Kodi, and Enigma2.</p>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">3. What internet speed do I need for smooth streaming?</div>
+            <p class="faq-a">We recommend at least 15 Mbps for HD channels and 25–30 Mbps for Full HD and 4K ultra-smooth playback.</p>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">4. Are channels and VOD updated automatically?</div>
+            <p class="faq-a">Yes, new live channels, movies, and TV series episodes are added weekly at no extra cost during your active subscription.</p>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">5. How can I contact customer support?</div>
+            <p class="faq-a">You can reach our 24/7 support team anytime via WhatsApp at +212 629-917205 or by email at contact@rockettv.site.</p>
+          </div>
+        `
+      },
+      'privacy': {
+        title: 'Privacy Policy',
+        html: `
+          <p>Your privacy is important to us. This Privacy Policy explains how RocketTV collects, uses, and protects your information when you visit our website or purchase a subscription.</p>
+          <h4>Information We Collect</h4>
+          <p>We only collect the minimal information necessary to process and deliver your subscription, such as your email address, chosen package, and optional device format (e.g., MAC address for MAG devices).</p>
+          <h4>How We Use Your Information</h4>
+          <ul>
+            <li>To deliver your IPTV activation details and setup instructions.</li>
+            <li>To provide customer and technical support via email or WhatsApp.</li>
+            <li>To send essential service updates or renewal reminders.</li>
+          </ul>
+          <h4>Payment Security & Data Protection</h4>
+          <p>All payments are processed securely through PayPal. We do not store credit card numbers or sensitive financial data on our servers, and we never sell or rent your personal information to third parties.</p>
+        `
+      },
+      'refund': {
+        title: 'Refund Policy',
+        html: `
+          <p>We stand behind the quality and stability of our IPTV service and offer a <strong>14-Day Money-Back Guarantee</strong>.</p>
+          <h4>Eligibility for a Refund</h4>
+          <ul>
+            <li>Refund requests must be submitted within 14 days of your initial purchase date.</li>
+            <li>If you experience technical issues that our support team is unable to resolve on your device or network, you qualify for a full refund.</li>
+          </ul>
+          <h4>How to Request a Refund</h4>
+          <p>To request a refund, please contact us at <a href="mailto:contact@rockettv.site">contact@rockettv.site</a> or message us on WhatsApp at <strong>+212 629-917205</strong> with your order email and transaction details. Approved refunds are processed back to your original PayPal payment method within 2–5 business days.</p>
+        `
+      },
+      'terms': {
+        title: 'Terms and Conditions',
+        html: `
+          <p>By accessing this website and subscribing to our IPTV service, you agree to comply with the following Terms and Conditions:</p>
+          <h4>1. Subscription & Account Usage</h4>
+          <p>Each subscription is intended for personal use. Sharing your login credentials publicly or streaming simultaneously on more connections than your plan allows may result in temporary suspension.</p>
+          <h4>2. Channel & VOD Availability</h4>
+          <p>We strive to maintain 99.9% uptime and update our lineup regularly. However, channel availability and stream quality may occasionally vary due to source broadcaster maintenance or your local internet connection.</p>
+          <h4>3. Internet Connection</h4>
+          <p>You are responsible for maintaining a stable high-speed internet connection and compatible streaming software/hardware.</p>
+          <h4>4. Modifications</h4>
+          <p>We reserve the right to update packages, features, or these terms at any time. For questions regarding these terms, contact us at <a href="mailto:contact@rockettv.site">contact@rockettv.site</a>.</p>
+        `
+      }
+    };
+
+    function openPageModal(pageKey) {
+      const page = pageScreens[pageKey];
+      if (!page) return;
+      modalTitle.textContent = page.title;
+      modalBody.innerHTML = page.html;
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function closeModalOnOutside(e) {
+      if (e.target === modal) {
+        closeModal();
+      }
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('active')) {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>
